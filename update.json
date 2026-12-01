@@ -1,6 +1,6 @@
 {
-  "version": "0.1.3",
-  "url": "https://github.com/kdlbit/IT-Admin-Toolbox-Releases/releases/download/v0.1.3/IT-Admin-Toolbox-Setup.exe",
-  "sha256": "1293ee9e739ac413cc2152ffdd365581599e7a575dc9e3b6e12d66221168f55b",
-  "notes": "Testrelease für automatische Aktualisierung von v0.1.2 auf v0.1.3."
+  "sha256": "bc5cfc689e17a1e15289d02583c4d4ef464d79c86d5f171138335ee674084e9f",
+  "url": "https://github.com/kdlbit/IT-Admin-Toolbox-Releases/releases/download/v0.1.5/IT-Admin-Toolbox-Setup-v0.1.5.exe",
+  "notes": "Wartungsrelease mit versionsabhängigem Installer und verbesserter Release-Automatisierung.",
+  "version": "0.1.5"
 }
